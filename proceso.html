@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>¿Cómo hacer un pedido? — Crochetbysofi</title>
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="assets/ico/apple-touch-icon.png">
+
+  <!-- ===== DOMINIO SEO ===== -->
+  <!-- meta description, canonical, OG, Twitter Card, JSON-LD (Organization) — agente SEO. Front no toca este bloque. -->
+  <!-- ===== FIN bloque SEO ===== -->
+
+  <!-- ===== DOMINIO CSS ===== -->
+  <!-- Tipografías (script caligráfico para logo/títulos + serif tipo Alice para texto) y hoja de estilos: las elige y enlaza css. Ver web/negocios/crochetbysofi.txt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alice&family=Dancing+Script:wght@600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261216">
+  <!-- ===== FIN bloque CSS ===== -->
+</head>
+<body data-page="proceso">
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <!-- Contrato JS: #site-header (.is-scrolled) · #btn-menu · #menu-panel · #menu-backdrop · #btn-menu-close (aria-expanded + hidden) -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+
+      <button type="button" class="menu-toggle" id="btn-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-panel">
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <a class="logo" href="index.html" aria-label="Crochetbysofi — inicio">
+        <span class="logo__crochet">Crochet</span><span class="logo__by">by</span><span class="logo__sofi">sofi</span>
+        <svg class="logo__thread" viewBox="0 0 120 24" aria-hidden="true" focusable="false">
+          <path class="logo__thread-path" pathLength="1" d="M2 16 C 20 22, 34 4, 46 12 C 56 19, 44 24, 40 17 C 36 9, 60 6, 78 14 C 92 20, 104 12, 118 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </a>
+
+      <nav class="nav-main" aria-label="Navegación principal">
+        <ul class="nav-main__list">
+          <li><a class="nav-main__link" href="index.html#colecciones">Colecciones</a></li>
+          <li><a class="nav-main__link" href="catalogo.html">Catálogo</a></li>
+          <li><a class="nav-main__link" href="index.html#sobre-sofi">Sobre mí</a></li>
+          <li><a class="nav-main__link" href="proceso.html" aria-current="page">¿Cómo hacer un pedido?</a></li>
+          <li><a class="nav-main__link" href="index.html#galeria">Galería</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="menu-backdrop" id="menu-backdrop" hidden></div>
+  <aside class="menu-panel" id="menu-panel" aria-label="Menú" hidden>
+    <button type="button" class="menu-panel__close" id="btn-menu-close" aria-label="Cerrar menú">
+      <span aria-hidden="true">&times;</span>
+    </button>
+    <nav aria-label="Menú móvil">
+      <ul class="menu-panel__list">
+        <li><a class="menu-panel__link" href="index.html#colecciones">Colecciones</a></li>
+        <li><a class="menu-panel__link" href="catalogo.html">Catálogo</a></li>
+        <li><a class="menu-panel__link" href="index.html#sobre-sofi">Sobre mí</a></li>
+        <li><a class="menu-panel__link" href="proceso.html" aria-current="page">¿Cómo hacer un pedido?</a></li>
+        <li><a class="menu-panel__link" href="index.html#galeria">Galería</a></li>
+      </ul>
+    </nav>
+    <div class="menu-panel__contact">
+      <a class="menu-panel__social" href="https://instagram.com/crochetbysofi_handmade" data-contact="instagram" target="_blank" rel="noopener noreferrer">@crochetbysofi_handmade</a>
+    </div>
+  </aside>
+
+  <main id="main">
+
+    <!-- ===== CABECERA DE PÁGINA ===== -->
+    <section class="page-hero" aria-labelledby="proceso-h1">
+      <div class="container page-hero__inner" data-reveal>
+        <p class="eyebrow">Pedidos</p>
+        <h1 class="page-hero__title" id="proceso-h1">¿Cómo hacer un pedido?</h1>
+        <p class="page-hero__lead">Como esta web funciona como catálogo, los pedidos se hacen escribiéndome directamente por <a href="https://instagram.com/crochetbysofi_handmade" data-contact="instagram" target="_blank" rel="noopener noreferrer">Instagram</a> o por correo electrónico (<a href="mailto:crochetbysofihandmade@gmail.com">crochetbysofihandmade@gmail.com</a>). Así es el proceso paso a paso:</p>
+      </div>
+    </section>
+
+    <!-- ===== PASOS ===== -->
+    <section class="section proceso" id="proceso" aria-labelledby="proceso-h1">
+      <div class="container">
+
+        <ol class="steps steps--texto">
+          <li class="step" data-reveal>
+            <span class="step__num" aria-hidden="true">01</span>
+            <h2 class="step__title">Escríbeme</h2>
+            <p class="step__text">Mándame un mensaje contándome qué pieza te ha gustado y en qué colores o detalles te gustaría pedirla.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num" aria-hidden="true">02</span>
+            <h2 class="step__title">Revisamos disponibilidad</h2>
+            <p class="step__text">Yo te confirmo si tengo esos materiales o colores disponibles (y si falta alguno, vemos alternativas).</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num" aria-hidden="true">03</span>
+            <h2 class="step__title">Confirmación y pago</h2>
+            <p class="step__text">Antes de empezar a tejer o de preparar el envío, te indico el precio total y cómo hacer el pago. Una vez recibido el pago, confirmo tu pedido.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num" aria-hidden="true">04</span>
+            <h2 class="step__title">Tejo tu pedido</h2>
+            <p class="step__text">Tejo tu pedido a mano y te aviso cuando esté terminado.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num" aria-hidden="true">05</span>
+            <h2 class="step__title">Preparamos el envío</h2>
+            <p class="step__text">Confirmamos tus datos y dejo el paquete listo.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num" aria-hidden="true">06</span>
+            <h2 class="step__title">Envío</h2>
+            <p class="step__text">Envío el paquete bien cuidado para que te llegue perfecto.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section page-cta" aria-labelledby="proceso-cta-titulo">
+      <div class="container page-cta__inner" data-reveal>
+        <h2 class="section__title" id="proceso-cta-titulo">¿Te ha gustado alguna pieza?</h2>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://instagram.com/crochetbysofi_handmade" data-contact="instagram" target="_blank" rel="noopener noreferrer">Escribir por Instagram</a>
+          <a class="btn btn--ghost" href="mailto:crochetbysofihandmade@gmail.com">Enviar un correo</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a class="logo logo--footer" href="index.html" aria-label="Crochetbysofi — volver al inicio">
+        <span class="logo__crochet">Crochet</span><span class="logo__by">by</span><span class="logo__sofi">sofi</span>
+      </a>
+      <p class="site-footer__tagline">Tejidos Artesanales Con Amor</p>
+      <nav aria-label="Pie de página">
+        <ul class="site-footer__links">
+          <li><a href="index.html#colecciones">Colecciones</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="index.html#sobre-sofi">Sobre mí</a></li>
+          <li><a href="proceso.html">¿Cómo hacer un pedido?</a></li>
+        </ul>
+      </nav>
+      <p class="site-footer__legal">&copy; <span id="year">2026</span> Crochetbysofi. Hecho a mano con amor.</p>
+    </div>
+  </footer>
+
+  <!-- ===== DOMINIO JS ===== -->
+  <script type="module" src="main.js?v=20261216"></script>
+  <!-- ===== FIN bloque JS ===== -->
+</body>
+</html>

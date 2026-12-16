@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patrones — Crochetbysofi</title>
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="assets/ico/apple-touch-icon.png">
+
+  <!-- ===== DOMINIO SEO ===== -->
+  <!-- meta description, canonical, OG, Twitter Card, JSON-LD (Organization) — agente SEO. Front no toca este bloque. -->
+  <!-- ===== FIN bloque SEO ===== -->
+
+  <!-- ===== DOMINIO CSS ===== -->
+  <!-- Tipografías (script caligráfico para logo/títulos + serif tipo Alice para texto) y hoja de estilos: las elige y enlaza css. Ver web/negocios/crochetbysofi.txt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alice&family=Dancing+Script:wght@600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261216">
+  <!-- ===== FIN bloque CSS ===== -->
+</head>
+<body data-page="patrones">
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <!-- Contrato JS: #site-header (.is-scrolled) · #btn-menu · #menu-panel · #menu-backdrop · #btn-menu-close (aria-expanded + hidden) -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+
+      <button type="button" class="menu-toggle" id="btn-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-panel">
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <a class="logo" href="index.html" aria-label="Crochetbysofi — inicio">
+        <span class="logo__crochet">Crochet</span><span class="logo__by">by</span><span class="logo__sofi">sofi</span>
+        <svg class="logo__thread" viewBox="0 0 120 24" aria-hidden="true" focusable="false">
+          <path class="logo__thread-path" pathLength="1" d="M2 16 C 20 22, 34 4, 46 12 C 56 19, 44 24, 40 17 C 36 9, 60 6, 78 14 C 92 20, 104 12, 118 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </a>
+
+      <nav class="nav-main" aria-label="Navegación principal">
+        <ul class="nav-main__list">
+          <li><a class="nav-main__link" href="index.html#colecciones">Colecciones</a></li>
+          <li><a class="nav-main__link" href="catalogo.html">Catálogo</a></li>
+          <li><a class="nav-main__link" href="index.html#sobre-sofi">Sobre mí</a></li>
+          <li><a class="nav-main__link" href="proceso.html">¿Cómo hacer un pedido?</a></li>
+          <li><a class="nav-main__link" href="index.html#galeria">Galería</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="menu-backdrop" id="menu-backdrop" hidden></div>
+  <aside class="menu-panel" id="menu-panel" aria-label="Menú" hidden>
+    <button type="button" class="menu-panel__close" id="btn-menu-close" aria-label="Cerrar menú">
+      <span aria-hidden="true">&times;</span>
+    </button>
+    <nav aria-label="Menú móvil">
+      <ul class="menu-panel__list">
+        <li><a class="menu-panel__link" href="index.html#colecciones">Colecciones</a></li>
+        <li><a class="menu-panel__link" href="catalogo.html">Catálogo</a></li>
+        <li><a class="menu-panel__link" href="index.html#sobre-sofi">Sobre mí</a></li>
+        <li><a class="menu-panel__link" href="proceso.html">¿Cómo hacer un pedido?</a></li>
+        <li><a class="menu-panel__link" href="index.html#galeria">Galería</a></li>
+      </ul>
+    </nav>
+    <div class="menu-panel__contact">
+      <a class="menu-panel__social" href="https://instagram.com/crochetbysofi_handmade" data-contact="instagram" target="_blank" rel="noopener noreferrer">@crochetbysofi_handmade</a>
+    </div>
+  </aside>
+
+  <main id="main">
+
+    <section class="page-hero" aria-labelledby="patrones-h1">
+      <div class="container page-hero__inner" data-reveal>
+        <p class="eyebrow">Hazlo tú</p>
+        <h1 class="page-hero__title" id="patrones-h1">Patrones</h1>
+        <p class="page-hero__lead">Instrucciones para tejer tus propias versiones.</p>
+        <img class="ph--portrait" src="assets/foto-subpagina-patrones.webp" alt="Ovillos, ganchillos, botones y una libreta con un patrón escrito a mano" width="736" height="920" decoding="async">
+        <div class="hero__actions">
+          <a class="btn btn--ghost" href="#perritos">Marcapáginas perrito</a>
+          <a class="btn btn--ghost" href="#monedero">Mini monedero</a>
+          <a class="btn btn--ghost" href="#estuche">Estuche</a>
+        </div>
+      </div>
+    </section>
+
+    <article class="section patron" id="perritos" aria-labelledby="perritos-titulo">
+      <div class="container patron__inner">
+        <p class="eyebrow">Patrón gratuito</p>
+        <h2 class="section__title" id="perritos-titulo">Marcapáginas perrito</h2>
+        <img class="ph--portrait" src="assets/subpagina-patrones/patron-de-perrito.webp" alt="Marcapáginas de crochet con forma de perro salchicha sobre una tela blanca y un libro" width="736" loading="lazy" decoding="async">
+        <h3 class="patron__subtitulo">Materiales necesarios</h3>
+        <p>Puedes cambiarlos a tu preferencia.</p>
+        <ul class="checklist">
+          <li>Hilo acrílico de grosor medio (en mi caso uso la marca Melissa):</li>
+          <li>Color principal para el perrito.</li>
+          <li>Color contrastante para el collar.</li>
+          <li>Hilo negro o blanco para bordar el ojo.</li>
+          <li>Ganchillo de 3.5 mm.</li>
+          <li>Aguja lanera.</li>
+          <li>Tijeras.</li>
+        </ul>
+        <p>(Puedes adaptar el hilo y ganchillo a los materiales que tengas a mano, teniendo en cuenta que el tamaño final del marcapáginas puede variar).</p>
+        <h3 class="patron__subtitulo">Abreviaturas</h3>
+        <ul class="checklist">
+          <li>cad = cadeneta</li>
+          <li>pb = punto bajo</li>
+          <li>pd = punto deslizado / enano</li>
+          <li>pa = punto alto</li>
+          <li>pma = punto medio alto</li>
+          <li>pat = punto alto triple</li>
+          <li>dism = disminución</li>
+        </ul>
+        <h3 class="patron__subtitulo">Información importante</h3>
+        <ul class="checklist">
+          <li>El proyecto se teje en filas de ida y vuelta, girando la labor al final de cada fila salvo que se indique lo contrario.</li>
+          <li>Intenta que la cadeneta inicial no quede demasiado apretada para que el marcapáginas no se curve.</li>
+          <li>La cadeneta de subida (cad de altura) no cuenta como punto.</li>
+          <li>Al final de cada fila verás entre paréntesis (...) el número total de puntos.</li>
+        </ul>
+        <h3 class="patron__subtitulo">Instrucciones</h3>
+        <h4 class="patron__subtitulo">1. CUERPO</h4>
+        <p>Con el color principal:</p>
+        <p>V1: 35 cad + 1 de altura para girar.</p>
+        <p>V2 - V5: Haz 35 pb, 1 cad y gira. (35 pb)</p>
+        <p>(Puedes hacer más o menos vueltas según el ancho que desees para el cuerpo del perrito).</p>
+        <p>Al terminar la V5, corta el hilo y remata.</p>
+        <h4 class="patron__subtitulo">2. CABEZA</h4>
+        <p>Cuenta 6 puntos hacia la izquierda desde el extremo superior derecho del cuerpo para enganchar el hilo.</p>
+        <p>V1: Engancha el hilo y teje 5 pb sobre el cuerpo + 8 cad al aire. Gira. (13 puntos)</p>
+        <p>V2: Teje 10 pb (empezando en la 2ª cad desde el ganchillo). Gira. (10 pb)</p>
+        <p>V3: Teje 9 pb (dejando el último punto sin tejer). Gira. (9 pb)</p>
+        <p>V4: 1 pd, 8 pb. Gira. (9 puntos)</p>
+        <p>V5: 7 pb, 1 pd. Gira. (8 puntos)</p>
+        <p>V6: 1 pd, 6 pb. Gira. (7 puntos)</p>
+        <p>V7: 1 dism, 1 pma, 1 pa, 1 pma, 1 pb, 1 pd. Gira.</p>
+        <p>V8: 1 pd, 4 pb.</p>
+        <h4 class="patron__subtitulo">3. BORDE DE REMATE, PATAS Y COLA</h4>
+        <p>Sin cortar el hilo, tejeremos una vuelta de puntos deslizados (pd) todo alrededor de la cabeza para darle forma e integrar las patas y la cola:</p>
+        <p>Borde de la cabeza: Teje pd alrededor de la cabeza.</p>
+        <p>Tip: En la punta de la nariz haz 2 pd en el mismo punto.</p>
+        <p>Al llegar al cuello, haz 2 pd en el mismo punto.</p>
+        <p>Pata 1: Al llegar al inicio del cuerpo:</p>
+        <p>Haz 4 cad, vuelve con 3 pb.</p>
+        <p>Salta 1 punto del cuerpo y engancha con 1 pd.</p>
+        <p>Abdomen: Teje 33 pd a lo largo de la parte inferior del cuerpo.</p>
+        <p>Pata 2:</p>
+        <p>Haz 4 cad, vuelve con 3 pb.</p>
+        <p>Salta 1 punto del cuerpo y engancha con 1 pd.</p>
+        <p>Cola: Teje pd hasta llegar al extremo posterior del perrito:</p>
+        <p>Haz 8 cad, vuelve con 7 pb.</p>
+        <p>Salta 1 punto del cuerpo y engancha con 1 pd.</p>
+        <p>Teje pd hasta completar la vuelta para rematar la parte trasera y cortar el hilo.</p>
+        <h4 class="patron__subtitulo">4. OREJA</h4>
+        <p>Con el color principal:</p>
+        <p>V1: Haz 10 cad.</p>
+        <p>V2: Teje a lo largo de la cadeneta: 2 pb, 2 pma, 1 pa, 2 pat, 1 pa.</p>
+        <p>En la última cadeneta teje: (2 pma, 2 pb) juntos en el mismo punto para dar la vuelta.</p>
+        <p>V3: Teje pd alrededor de toda la oreja para darle firmeza.</p>
+        <p>Corta el hilo dejando la hebra larga para coser. Con la aguja lanera, cose la oreja en la parte superior de la cabeza.</p>
+        <h4 class="patron__subtitulo">5. COLLAR</h4>
+        <p>Con el color contrastante:</p>
+        <p>V1: 12 cad</p>
+        <p>Corta el hilo y ata la cadeneta alrededor del cuello del perrito. Deja el nudo por la parte trasera y corta el exceso de hilo.</p>
+        <h4 class="patron__subtitulo">6. DETALLES FINALES (OJO)</h4>
+        <p>Con hilo negro o blanco y la aguja lanera, borda un pequeño nudo francés o unas puntadas en la cabeza para formar el ojito del perrito.</p>
+        <p>¡Y listo! Ya tienes terminado tu marcapáginas de perrito.</p>
+      </div>
+    </article>
+
+    <article class="section patron" id="monedero" aria-labelledby="monedero-titulo">
+      <div class="container patron__inner">
+        <p class="eyebrow">Patrón gratuito</p>
+        <h2 class="section__title" id="monedero-titulo">Mini monedero</h2>
+        <img class="ph--portrait" src="assets/subpagina-patrones/patron-monedero.webp" alt="Dos mini monederos de crochet con solapa de conchas y botón de madera" width="736" loading="lazy" decoding="async">
+        <h3 class="patron__subtitulo">Materiales necesarios</h3>
+        <p>Puedes cambiarlos a tu preferencia.</p>
+        <ul class="checklist">
+          <li>Hilo acrílico de grosor medio (en mi caso uso la marca Melissa):</li>
+          <li>Color principal</li>
+          <li>Color contrastante para el borde de conchas</li>
+          <li>Ganchillo de 4.5 mm.</li>
+          <li>Aguja lanera.</li>
+          <li>Tijeras.</li>
+          <li>1 botón.</li>
+          <li>Hilo de coser convencional y aguja fina (para el botón).</li>
+        </ul>
+        <p>(Puedes adaptar el hilo y ganchillo a los materiales que tengas a mano, teniendo en cuenta que el tamaño final del marcapáginas puede variar).</p>
+        <h3 class="patron__subtitulo">Abreviaturas</h3>
+        <ul class="checklist">
+          <li>cad = cadeneta</li>
+          <li>pb = punto bajo</li>
+          <li>pd = punto deslizado / enano</li>
+          <li>pa = punto alto</li>
+          <li>aum = aumento (2 puntos en el mismo punto)</li>
+        </ul>
+        <h3 class="patron__subtitulo">Medidas y tensión</h3>
+        <p>Medida final aproximada: 8 cm de alto x 10 cm de ancho (con el monedero cerrado).</p>
+        <p>Nota importante: Las medidas finales dependerán del grosor de tu hilo, el tamaño de ganchillo que utilices y tu tensión al tejer. Puedes hacer la tira inicial más larga o más ancha si quieres un monedero de mayor tamaño</p>
+        <h3 class="patron__subtitulo">Información importante</h3>
+        <ul class="checklist">
+          <li>El cuerpo se teje en una sola tira rectangular que luego doblaremos y coseremos por los laterales.</li>
+          <li>La cadeneta de subida en filas de punto bajo (1 cad) no cuenta como punto.</li>
+          <li>Al final de cada fila verás entre paréntesis (...) el número total de puntos.</li>
+        </ul>
+        <h3 class="patron__subtitulo">Instrucciones</h3>
+        <h4 class="patron__subtitulo">1. CUERPO Y SOLAPA</h4>
+        <p>Con el color principal:</p>
+        <p>V1 (Solapa y ojal): Haz 14 cad + 3 cad de subida (que cuentan como el 1er pa). Teje 5 pa (empezando en la 4ª cad desde el ganchillo), haz 2 cad al aire y salta 2 cadenetas base, y teje 6 pa en las últimas cadenetas. (14 puntos en total)</p>
+        <p>V2 - V8: Haz 1 cad, gira y teje 14 pb en cada fila (tejiendo 2 pb sobre el hueco de las cadenetas del ojal en la V2). (14 pb)</p>
+        <p>V9 (Aumentos): 1 cad, gira. Haz 1 aum en el primer punto, 12 pb, 1 aum en el último punto. (16 pb)</p>
+        <p>V10 en adelante (Base y Trasera): 1 cad, gira y teje 16 pb en cada fila hasta alcanzar el largo deseado para el cuerpo del monedero (en mi caso, unos 20 cm de largo total desde el inicio).</p>
+        <p>Borde de remate:</p>
+        <p>Al llegar al final de la última fila, sin cortar el hilo, teje una vuelta de pb todo alrededor del borde de la tira rectangular para emparejar el tejido.</p>
+        <p>Tip: Haz 3 pb en cada esquina para que las puntas queden redondeadas y no se doblen hacia adentro.</p>
+        <p>Al terminar el borde, corta el hilo dejando una hebra bien larga para poder coser la estructura.</p>
+        <h4 class="patron__subtitulo">2. MONTAJE Y COSTURA</h4>
+        <p>Coloca el rectángulo con el reverso mirando hacia ti.</p>
+        <p>Dobla la parte inferior del rectángulo hacia arriba (hasta llegar a la altura donde realizaste la fila de aumentos de la V9).</p>
+        <p>Con la aguja lanera y la hebra larga que dejaste, cose los laterales del monedero utilizando la técnica de costura que prefieras.</p>
+        <p>Truco artesanal: Te recomiendo coser la pieza con el tejido del revés hacia afuera. Una vez terminadas las dos costuras laterales, dale la vuelta al monedero como si fuera un calcetín: la costura quedará oculta por dentro y se verá superpulida.</p>
+        <h4 class="patron__subtitulo">3. BORDE DE CONCHAS EN LA SOLAPA</h4>
+        <p>Con el hilo de color contrastante:</p>
+        <p>Engancha el hilo en una de las esquinas del borde de la solapa.</p>
+        <p>En ese mismo punto, teje 1 pb.</p>
+        <p>Secuencia de las conchas: Salta 1 punto, teje 5 pa en el siguiente punto (forma la concha), salta 1 punto, teje 1 pb.</p>
+        <p>Repite esta secuencia a lo largo de toda la solapa para cubrir el borde.</p>
+        <p>Corta el hilo y esconde la hebra por dentro con la aguja lanera.</p>
+        <h4 class="patron__subtitulo">4. DETALLES FINALES (BOTÓN)</h4>
+        <p>Con la solapa cerrada sobre la parte frontal del monedero para marcar el punto exacto donde se ubica el ojal.</p>
+        <p>Con aguja e hilo fino, cose el botón en la parte frontal.</p>
+        <p>Tip: intenta coserlo lo más abajo posible dentro de la zona marcada para que, al cerrar el monedero, quede bien ajustado y las monedas o cosas pequeñas no se salgan por los lados.</p>
+        <p>¡Y listo! Tenemos el monedero terminado.</p>
+      </div>
+    </article>
+
+    <article class="section patron" id="estuche" aria-labelledby="estuche-titulo">
+      <div class="container patron__inner">
+        <p class="eyebrow">Patrón gratuito</p>
+        <h2 class="section__title" id="estuche-titulo">Estuche</h2>
+        <img class="ph--portrait" src="assets/subpagina-patrones/patron-estuche.webp" alt="Dos estuches de crochet, marrón y rosa, con borde de conchas y botón" width="736" loading="lazy" decoding="async">
+        <h3 class="patron__subtitulo">Materiales necesarios</h3>
+        <p>Puedes cambiarlos a tu preferencia.</p>
+        <ul class="checklist">
+          <li>Hilo acrílico de grosor medio (en mi caso uso la marca Melissa):</li>
+          <li>Color principal</li>
+          <li>Color contrastante para el borde de conchas</li>
+          <li>Ganchillo de 4.5 mm.</li>
+          <li>Aguja lanera.</li>
+          <li>Tijeras.</li>
+          <li>1 botón.</li>
+          <li>Hilo de coser convencional y aguja fina (para el botón).</li>
+        </ul>
+        <p>(Puedes adaptar el hilo y ganchillo a los materiales que tengas a mano, teniendo en cuenta que el tamaño final del marcapáginas puede variar).</p>
+        <h3 class="patron__subtitulo">Abreviaturas</h3>
+        <ul class="checklist">
+          <li>cad = cadeneta</li>
+          <li>pb = punto bajo</li>
+          <li>pd = punto deslizado / enano</li>
+          <li>pa = punto alto</li>
+          <li>aum = aumento (2 puntos en el mismo punto)</li>
+        </ul>
+        <h3 class="patron__subtitulo">Medidas y tensión</h3>
+        <p>Medida final aproximada: 15 cm de alto x 20 cm de ancho (con el estuche cerrado).</p>
+        <p>Nota importante: Las medidas finales dependerán del grosor de tu hilo, el tamaño de ganchillo que utilices y tu tensión al tejer. Puedes hacer la tira inicial más larga o más ancha si quieres un estuche de mayor tamaño</p>
+        <h3 class="patron__subtitulo">Información importante</h3>
+        <ul class="checklist">
+          <li>El cuerpo se teje en una sola tira rectangular que luego doblaremos y coseremos por los laterales.</li>
+          <li>La cadeneta de subida en filas de punto bajo (1 cad) no cuenta como punto.</li>
+          <li>Al final de cada fila verás entre paréntesis (...) el número total de puntos.</li>
+        </ul>
+        <h3 class="patron__subtitulo">Instrucciones</h3>
+        <h4 class="patron__subtitulo">1. CUERPO Y SOLAPA</h4>
+        <p>Con el color principal:</p>
+        <p>V1 (Solapa y ojal): Haz 28 cad + 3 cad de subida (que cuentan como el 1er pa). Teje 12 pa (empezando en la 4ª cad desde el ganchillo), haz 2 cad al aire y salta 2 cadenetas base, y teje 13 pa en las últimas cadenetas. (28 puntos en total)</p>
+        <p>V2 - V8: Haz 1 cad, gira y teje 28 pb en cada fila (tejiendo 2 pb sobre el hueco de las cadenetas del ojal en la V2). (28 pb)</p>
+        <p>V9 (Aumentos): 1 cad, gira. Haz 1 aum en el primer punto, 12 pb, 1 aum en el último punto. (30 pb)</p>
+        <p>V10 en adelante (Base y trasera): 1 cad, gira y teje 30 pb en cada fila hasta alcanzar el largo deseado para el cuerpo del estuche (en mi caso, unos 25 cm de largo total desde el inicio).</p>
+        <p>Borde de remate:</p>
+        <p>Al llegar al final de la última fila, sin cortar el hilo, teje una vuelta de pb todo alrededor del borde de la tira rectangular para emparejar el tejido.</p>
+        <p>Tip: Haz 3 pb en cada esquina para que las puntas queden redondeadas y no se doblen hacia adentro.</p>
+        <p>Al terminar el borde, corta el hilo dejando una hebra bien larga para poder coser la estructura.</p>
+        <h4 class="patron__subtitulo">2. MONTAJE Y COSTURA</h4>
+        <p>Coloca el rectángulo con el reverso mirando hacia ti.</p>
+        <p>Dobla la parte inferior del rectángulo hacia arriba (hasta llegar a la altura donde realizaste la fila de aumentos de la V9).</p>
+        <p>Con la aguja lanera y la hebra larga que dejaste, cose los laterales del estuche utilizando la técnica de costura que prefieras.</p>
+        <p>Truco artesanal: Te recomiendo coser la pieza con el tejido del revés hacia afuera. Una vez terminadas las dos costuras laterales, dale la vuelta al estuche como si fuera un calcetín: la costura quedará oculta por dentro y se verá superpulida.</p>
+        <h4 class="patron__subtitulo">3. BORDE DE CONCHAS EN LA SOLAPA</h4>
+        <p>Con el hilo de color contrastante:</p>
+        <p>Engancha el hilo en una de las esquinas del borde de la solapa.</p>
+        <p>En ese mismo punto, teje 1 pb.</p>
+        <p>Secuencia de las conchas: Salta 1 punto, teje 5 pa en el siguiente punto (forma la concha), salta 1 punto, teje 1 pb.</p>
+        <p>Repite esta secuencia a lo largo de toda la solapa para cubrir el borde.</p>
+        <p>Corta el hilo y esconde la hebra por dentro con la aguja lanera.</p>
+        <h4 class="patron__subtitulo">4. DETALLES FINALES (BOTÓN)</h4>
+        <p>Con la solapa cerrada sobre la parte frontal del estuche para marcar el punto exacto donde se ubica el ojal.</p>
+        <p>Con aguja e hilo fino, cose el botón en la parte frontal.</p>
+        <p>Tip: intenta coserlo lo más abajo posible dentro de la zona marcada para que, al cerrar el estuche, quede bien para que las cosas pequeñas no se salgan por los lados.</p>
+        <p>¡Y listo! Ya lo tienes terminado.</p>
+      </div>
+    </article>
+
+    <section class="section page-cta" aria-labelledby="patrones-cta-titulo">
+      <div class="container page-cta__inner" data-reveal>
+        <h2 class="section__title" id="patrones-cta-titulo">¿Prefieres que te lo teja yo?</h2>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="proceso.html">¿Cómo hacer un pedido?</a>
+          <a class="btn btn--ghost" href="catalogo.html">Ver catálogo</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a class="logo logo--footer" href="index.html" aria-label="Crochetbysofi — volver al inicio">
+        <span class="logo__crochet">Crochet</span><span class="logo__by">by</span><span class="logo__sofi">sofi</span>
+      </a>
+      <p class="site-footer__tagline">Tejidos Artesanales Con Amor</p>
+      <nav aria-label="Pie de página">
+        <ul class="site-footer__links">
+          <li><a href="index.html#colecciones">Colecciones</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="index.html#sobre-sofi">Sobre mí</a></li>
+          <li><a href="proceso.html">¿Cómo hacer un pedido?</a></li>
+        </ul>
+      </nav>
+      <p class="site-footer__legal">&copy; <span id="year">2026</span> Crochetbysofi. Hecho a mano con amor.</p>
+    </div>
+  </footer>
+
+  <!-- ===== DOMINIO JS ===== -->
+  <script type="module" src="main.js?v=20261216"></script>
+  <!-- ===== FIN bloque JS ===== -->
+</body>
+</html>

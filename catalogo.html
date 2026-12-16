@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo — Crochetbysofi</title>
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="assets/ico/apple-touch-icon.png">
+
+  <!-- ===== DOMINIO SEO ===== -->
+  <!-- meta description, canonical, OG, Twitter Card, JSON-LD (Organization) — agente SEO. Front no toca este bloque. -->
+  <!-- ===== FIN bloque SEO ===== -->
+
+  <!-- ===== DOMINIO CSS ===== -->
+  <!-- Tipografías (script caligráfico para logo/títulos + serif tipo Alice para texto) y hoja de estilos: las elige y enlaza css. Ver web/negocios/crochetbysofi.txt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alice&family=Dancing+Script:wght@600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261216">
+  <!-- ===== FIN bloque CSS ===== -->
+</head>
+<body data-page="catalogo">
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <!-- Contrato JS: #site-header (.is-scrolled) · #btn-menu · #menu-panel · #menu-backdrop · #btn-menu-close (aria-expanded + hidden) -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+
+      <button type="button" class="menu-toggle" id="btn-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-panel">
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <a class="logo" href="index.html" aria-label="Crochetbysofi — inicio">
+        <span class="logo__crochet">Crochet</span><span class="logo__by">by</span><span class="logo__sofi">sofi</span>
+        <svg class="logo__thread" viewBox="0 0 120 24" aria-hidden="true" focusable="false">
+          <path class="logo__thread-path" pathLength="1" d="M2 16 C 20 22, 34 4, 46 12 C 56 19, 44 24, 40 17 C 36 9, 60 6, 78 14 C 92 20, 104 12, 118 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </a>
+
+      <nav class="nav-main" aria-label="Navegación principal">
+        <ul class="nav-main__list">
+          <li><a class="nav-main__link" href="index.html#colecciones">Colecciones</a></li>
+          <li><a class="nav-main__link" href="catalogo.html" aria-current="page">Catálogo</a></li>
+          <li><a class="nav-main__link" href="index.html#sobre-sofi">Sobre mí</a></li>
+          <li><a class="nav-main__link" href="proceso.html">¿Cómo hacer un pedido?</a></li>
+          <li><a class="nav-main__link" href="index.html#galeria">Galería</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="menu-backdrop" id="menu-backdrop" hidden></div>
+  <aside class="menu-panel" id="menu-panel" aria-label="Menú" hidden>
+    <button type="button" class="menu-panel__close" id="btn-menu-close" aria-label="Cerrar menú">
+      <span aria-hidden="true">&times;</span>
+    </button>
+    <nav aria-label="Menú móvil">
+      <ul class="menu-panel__list">
+        <li><a class="menu-panel__link" href="index.html#colecciones">Colecciones</a></li>
+        <li><a class="menu-panel__link" href="catalogo.html" aria-current="page">Catálogo</a></li>
+        <li><a class="menu-panel__link" href="index.html#sobre-sofi">Sobre mí</a></li>
+        <li><a class="menu-panel__link" href="proceso.html">¿Cómo hacer un pedido?</a></li>
+        <li><a class="menu-panel__link" href="index.html#galeria">Galería</a></li>
+      </ul>
+    </nav>
+    <div class="menu-panel__contact">
+      <a class="menu-panel__social" href="https://instagram.com/crochetbysofi_handmade" data-contact="instagram" target="_blank" rel="noopener noreferrer">@crochetbysofi_handmade</a>
+    </div>
+  </aside>
+
+  <main id="main">
+
+    <!-- ===== CABECERA DE CATÁLOGO ===== -->
+    <!-- Contrato CSS/JS: web/negocios/crochetbysofi/BRIEFING_CATALOGO.md -->
+    <section class="catalog-head" aria-labelledby="catalogo-h1">
+      <p class="eyebrow">Catálogo</p>
+      <h1 class="catalog-head__title" id="catalogo-h1">Hecho a mano, pieza a pieza</h1>
+      <nav class="catalog-pills" aria-label="Filtrar por categoría">
+        <a class="cat-pill is-active" href="catalogo.html" data-cat="" aria-current="true">Todos</a>
+        <a class="cat-pill" href="catalogo.html?cat=marcapaginas" data-cat="marcapaginas">Marcapáginas</a>
+        <a class="cat-pill" href="catalogo.html?cat=accesorios" data-cat="accesorios">Accesorios</a>
+        <a class="cat-pill" href="catalogo.html?cat=monederos" data-cat="monederos">Monederos</a>
+        <a class="cat-pill" href="catalogo.html?cat=patrones" data-cat="patrones">Patrones</a>
+      </nav>
+    </section>
+
+    <div class="catalog-list">
+      <article class="cat-item cat-item--variantes" id="marcapaginas-rosas" data-category="marcapaginas">
+        <div class="cat-item__media">
+          <img src="assets/catalogo/marcapagina-de-rosa.webp" alt="Marcapáginas de crochet con rosa roja sobre un libro abierto" width="736" height="736" loading="lazy" decoding="async" data-variant-media>
+        </div>
+        <div class="cat-item__content">
+          <p class="eyebrow">Marcapáginas</p>
+          <h2 class="cat-item__name">Marcapáginas de rosas</h2>
+
+          <div class="variant-picker">
+            <p class="variant-picker__label" id="marcapaginas-rosas-label">Color</p>
+            <div class="variant-swatches" role="group" aria-labelledby="marcapaginas-rosas-label">
+              <button class="variant-swatch is-active" type="button" data-image="assets/catalogo/marcapagina-de-rosa.webp" data-alt="Marcapáginas de crochet con rosa roja sobre un libro abierto" data-product="Marcapáginas de rosas · Roja" aria-pressed="true" aria-controls="marcapaginas-rosas-panel-roja">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/marcapagina-de-rosa.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Roja</span>
+              </button>
+              <button class="variant-swatch" type="button" data-image="assets/catalogo/marcapagina-de-rosa-rosada.webp" data-alt="Marcapáginas de crochet con rosa rosada sobre un libro abierto" data-product="Marcapáginas de rosas · Rosada" aria-pressed="false" aria-controls="marcapaginas-rosas-panel-rosada">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/marcapagina-de-rosa-rosada.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Rosada</span>
+              </button>
+              <button class="variant-swatch" type="button" data-image="assets/catalogo/marcapagina-de-rosa-azul.webp" data-alt="Marcapáginas de crochet con rosa azul sobre un libro abierto" data-product="Marcapáginas de rosas · Azul" aria-pressed="false" aria-controls="marcapaginas-rosas-panel-azul">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/marcapagina-de-rosa-azul.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Azul</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="variant-panels" aria-live="polite">
+            <div class="variant-panel" id="marcapaginas-rosas-panel-roja">
+              <p class="cat-item__desc">Una rosa roja con su tallo y hoja para marcar tu lectura.</p>
+            </div>
+            <div class="variant-panel" id="marcapaginas-rosas-panel-rosada" hidden>
+              <p class="cat-item__desc">Una rosa rosada con su tallo y hoja para marcar tu lectura.</p>
+            </div>
+            <div class="variant-panel" id="marcapaginas-rosas-panel-azul" hidden>
+              <p class="cat-item__desc">Una rosa azul con su tallo y hoja para marcar tu lectura.</p>
+            </div>
+          </div>
+
+          <p class="cat-item__price"><span class="price">6&nbsp;€</span></p>
+          <a class="btn btn--primary cat-item__como" href="proceso.html" aria-label="Cómo pedirlo: Marcapáginas de rosas">Cómo pedirlo</a>
+        </div>
+      </article>
+      <article class="cat-item" id="marcapaginas-perritos" data-category="marcapaginas">
+        <div class="cat-item__media">
+          <img src="assets/catalogo/marcapagina-de-perritos.webp" alt="Tres marcapáginas de crochet con forma de perro salchicha" width="736" height="981" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-item__content">
+          <p class="eyebrow">Marcapáginas</p>
+          <h2 class="cat-item__name">Marcapáginas perritos</h2>
+          <p class="cat-item__desc">Un perro salchicha que guarda tu página.</p>
+          <p class="cat-item__price"><span class="price">6&nbsp;€</span></p>
+          <a class="btn btn--primary cat-item__como" href="proceso.html" aria-label="Cómo pedirlo: Marcapáginas perritos">Cómo pedirlo</a>
+        </div>
+      </article>
+      <article class="cat-item" id="marcapaginas-basicos" data-category="marcapaginas">
+        <div class="cat-item__media">
+          <img src="assets/catalogo/marcapaginas-basicos.webp" alt="Marcapáginas de crochet de varios colores y formas sobre sus tarjetas" width="736" height="920" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-item__content">
+          <p class="eyebrow">Marcapáginas</p>
+          <h2 class="cat-item__name">Marcapáginas básicos</h2>
+          <p class="cat-item__desc">Sencillos y coloridos, para no perder nunca la página.</p>
+          <p class="cat-item__price"><span class="price">3,50&nbsp;€</span></p>
+          <a class="btn btn--primary cat-item__como" href="proceso.html" aria-label="Cómo pedirlo: Marcapáginas básicos">Cómo pedirlo</a>
+        </div>
+      </article>
+      <article class="cat-item cat-item--variantes" id="llaveros" data-category="accesorios">
+        <div class="cat-item__media">
+          <img src="assets/catalogo/llaveros.webp" alt="Tres llaveros de rosas de crochet en rosa, malva y lila" width="736" height="920" loading="lazy" decoding="async" data-variant-media>
+        </div>
+        <div class="cat-item__content">
+          <p class="eyebrow">Accesorios</p>
+          <h2 class="cat-item__name">Llaveros de rosa</h2>
+
+          <div class="variant-picker">
+            <p class="variant-picker__label" id="llaveros-label">Color</p>
+            <div class="variant-swatches" role="group" aria-labelledby="llaveros-label">
+              <button class="variant-swatch is-active" type="button" data-image="assets/catalogo/llaveros.webp" data-alt="Tres llaveros de rosas de crochet en rosa, malva y lila" data-product="Llaveros de rosa · Pastel" aria-pressed="true" aria-controls="llaveros-panel-pastel">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/llaveros.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Pastel</span>
+              </button>
+              <button class="variant-swatch" type="button" data-image="assets/catalogo/llaveros-colores.webp" data-alt="Cuatro llaveros de rosas de crochet en lila, rosa, rojo y azul" data-product="Llaveros de rosa · Colores vivos" aria-pressed="false" aria-controls="llaveros-panel-vivos">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/llaveros-colores.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Colores vivos</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="variant-panels" aria-live="polite">
+            <div class="variant-panel" id="llaveros-panel-pastel">
+              <p class="cat-item__desc">Rosas tejidas en tonos rosa y lila, con su anilla.</p>
+            </div>
+            <div class="variant-panel" id="llaveros-panel-vivos" hidden>
+              <p class="cat-item__desc">La misma rosa en colores vivos: elige la tuya.</p>
+            </div>
+          </div>
+
+          <p class="cat-item__price"><span class="price">6&nbsp;€</span></p>
+          <a class="btn btn--primary cat-item__como" href="proceso.html" aria-label="Cómo pedirlo: Llaveros de rosa">Cómo pedirlo</a>
+        </div>
+      </article>
+      <article class="cat-item cat-item--variantes" id="bandanas" data-category="accesorios">
+        <div class="cat-item__media">
+          <img src="assets/catalogo/bandanas.webp" alt="Bandana de crochet calada en color café" width="736" height="920" loading="lazy" decoding="async" data-variant-media>
+        </div>
+        <div class="cat-item__content">
+          <p class="eyebrow">Accesorios</p>
+          <h2 class="cat-item__name">Bandanas</h2>
+
+          <div class="variant-picker">
+            <p class="variant-picker__label" id="bandanas-label">Modelo</p>
+            <div class="variant-swatches" role="group" aria-labelledby="bandanas-label">
+              <button class="variant-swatch is-active" type="button" data-image="assets/catalogo/bandanas.webp" data-alt="Bandana de crochet calada en color café" data-product="Bandanas · Café" aria-pressed="true" aria-controls="bandanas-panel-cafe">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/bandanas.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Café</span>
+              </button>
+              <button class="variant-swatch" type="button" data-image="assets/catalogo/bandana-roja.webp" data-alt="Bandana de crochet en color rojo frambuesa" data-product="Bandanas · Roja" aria-pressed="false" aria-controls="bandanas-panel-roja">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/bandana-roja.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Roja</span>
+              </button>
+              <button class="variant-swatch" type="button" data-image="assets/catalogo/bandanas-marron-blanca.webp" data-alt="Dos bandanas de crochet, una marrón claro y otra blanca con borde rosa" data-product="Bandanas · Marrón y blanca" aria-pressed="false" aria-controls="bandanas-panel-marron-blanca">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/bandanas-marron-blanca.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Marrón y blanca</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="variant-panels" aria-live="polite">
+            <div class="variant-panel" id="bandanas-panel-cafe">
+              <p class="cat-item__desc">Punto calado y tiras para atarla.</p>
+            </div>
+            <div class="variant-panel" id="bandanas-panel-roja" hidden>
+              <p class="cat-item__desc">Un rojo intenso en punto de conchas.</p>
+            </div>
+            <div class="variant-panel" id="bandanas-panel-marron-blanca" hidden>
+              <p class="cat-item__desc">Dos estilos: marrón claro o blanca con borde rosa.</p>
+            </div>
+          </div>
+
+          <p class="cat-item__price"><span class="price">18&nbsp;€</span></p>
+          <a class="btn btn--primary cat-item__como" href="proceso.html" aria-label="Cómo pedirlo: Bandanas">Cómo pedirlo</a>
+        </div>
+      </article>
+      <article class="cat-item" id="scrunchies" data-category="accesorios">
+        <div class="cat-item__media">
+          <img src="assets/catalogo/scrunchies.webp" alt="Montón de scrunchies de crochet con volantes en azul, amarillo, rosa y blanco" width="736" height="920" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-item__content">
+          <p class="eyebrow">Accesorios</p>
+          <h2 class="cat-item__name">Scrunchies</h2>
+          <p class="cat-item__desc">Volantes en dos colores para recoger el pelo.</p>
+          <p class="cat-item__price"><span class="price">5&nbsp;€</span></p>
+          <a class="btn btn--primary cat-item__como" href="proceso.html" aria-label="Cómo pedirlo: Scrunchies">Cómo pedirlo</a>
+        </div>
+      </article>
+      <article class="cat-item cat-item--variantes" id="collares" data-category="accesorios">
+        <div class="cat-item__media">
+          <img src="assets/catalogo/collares.webp" alt="Tres collares de crochet con flor en tonos azules" width="736" height="981" loading="lazy" decoding="async" data-variant-media>
+        </div>
+        <div class="cat-item__content">
+          <p class="eyebrow">Accesorios</p>
+          <h2 class="cat-item__name">Collares</h2>
+
+          <div class="variant-picker">
+            <p class="variant-picker__label" id="collares-label">Ver</p>
+            <div class="variant-swatches" role="group" aria-labelledby="collares-label">
+              <button class="variant-swatch is-active" type="button" data-image="assets/catalogo/collares.webp" data-alt="Tres collares de crochet con flor en tonos azules" data-product="Collares · Colores" aria-pressed="true" aria-controls="collares-panel-surtido">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/collares.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Colores</span>
+              </button>
+              <button class="variant-swatch" type="button" data-image="assets/catalogo/collar.webp" data-alt="Collar de crochet con flor azul puesto sobre una camiseta negra" data-product="Collares · Puesto" aria-pressed="false" aria-controls="collares-panel-puesto">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/collar.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Puesto</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="variant-panels" aria-live="polite">
+            <div class="variant-panel" id="collares-panel-surtido">
+              <p class="cat-item__desc">Flor de crochet con cordón para anudar, en varios tonos.</p>
+            </div>
+            <div class="variant-panel" id="collares-panel-puesto" hidden>
+              <p class="cat-item__desc">Así queda puesto.</p>
+            </div>
+          </div>
+
+          <p class="cat-item__price"><span class="price">6&nbsp;€</span></p>
+          <a class="btn btn--primary cat-item__como" href="proceso.html" aria-label="Cómo pedirlo: Collares">Cómo pedirlo</a>
+        </div>
+      </article>
+      <article class="cat-item cat-item--variantes" id="cuellos" data-category="accesorios">
+        <div class="cat-item__media">
+          <img src="assets/catalogo/cuellos.webp" alt="Tres cuellos de crochet en azul marino, beige y rosa" width="736" height="920" loading="lazy" decoding="async" data-variant-media>
+        </div>
+        <div class="cat-item__content">
+          <p class="eyebrow">Accesorios</p>
+          <h2 class="cat-item__name">Cuellos</h2>
+
+          <div class="variant-picker">
+            <p class="variant-picker__label" id="cuellos-label">Modelo</p>
+            <div class="variant-swatches" role="group" aria-labelledby="cuellos-label">
+              <button class="variant-swatch is-active" type="button" data-image="assets/catalogo/cuellos.webp" data-alt="Tres cuellos de crochet en azul marino, beige y rosa" data-product="Cuellos · Colores" aria-pressed="true" aria-controls="cuellos-panel-surtido">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/cuellos.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Colores</span>
+              </button>
+              <button class="variant-swatch" type="button" data-image="assets/catalogo/cuello-azul.webp" data-alt="Cuello de crochet azul puesto sobre una camiseta negra" data-product="Cuellos · Azul" aria-pressed="false" aria-controls="cuellos-panel-azul">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/cuello-azul.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Azul</span>
+              </button>
+              <button class="variant-swatch" type="button" data-image="assets/catalogo/cuello-rosa.webp" data-alt="Cuello de crochet en tono coral" data-product="Cuellos · Coral" aria-pressed="false" aria-controls="cuellos-panel-rosa">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/cuello-rosa.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Coral</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="variant-panels" aria-live="polite">
+            <div class="variant-panel" id="cuellos-panel-surtido">
+              <p class="cat-item__desc">Cuello calado tejido a mano, en varios colores.</p>
+            </div>
+            <div class="variant-panel" id="cuellos-panel-azul" hidden>
+              <p class="cat-item__desc">En azul cielo, para dar un toque a cualquier camiseta.</p>
+            </div>
+            <div class="variant-panel" id="cuellos-panel-rosa" hidden>
+              <p class="cat-item__desc">En un tono coral cálido.</p>
+            </div>
+          </div>
+
+          <p class="cat-item__price"><span class="price">12&nbsp;€</span></p>
+          <a class="btn btn--primary cat-item__como" href="proceso.html" aria-label="Cómo pedirlo: Cuellos">Cómo pedirlo</a>
+        </div>
+      </article>
+      <article class="cat-item cat-item--variantes" id="posavasos" data-category="accesorios">
+        <div class="cat-item__media">
+          <img src="assets/catalogo/posa-vasos.webp" alt="Tres juegos de posavasos de crochet en forma de corazón: verde, turquesa y rosa" width="736" height="920" loading="lazy" decoding="async" data-variant-media>
+        </div>
+        <div class="cat-item__content">
+          <p class="eyebrow">Accesorios</p>
+          <h2 class="cat-item__name">Posavasos</h2>
+
+          <div class="variant-picker">
+            <p class="variant-picker__label" id="posavasos-label">Color</p>
+            <div class="variant-swatches" role="group" aria-labelledby="posavasos-label">
+              <button class="variant-swatch is-active" type="button" data-image="assets/catalogo/posa-vasos.webp" data-alt="Tres juegos de posavasos de crochet en forma de corazón: verde, turquesa y rosa" data-product="Posavasos · Surtido" aria-pressed="true" aria-controls="posavasos-panel-surtido">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/posa-vasos.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Surtido</span>
+              </button>
+              <button class="variant-swatch" type="button" data-image="assets/catalogo/posavasos-marron.webp" data-alt="Posavasos de crochet en forma de corazón marrones con borde celeste" data-product="Posavasos · Marrón" aria-pressed="false" aria-controls="posavasos-panel-marron">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/posavasos-marron.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Marrón</span>
+              </button>
+              <button class="variant-swatch" type="button" data-image="assets/catalogo/posavasos-rojo.webp" data-alt="Posavasos de crochet en forma de corazón rojos con borde blanco" data-product="Posavasos · Rojo" aria-pressed="false" aria-controls="posavasos-panel-rojo">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/posavasos-rojo.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Rojo</span>
+              </button>
+              <button class="variant-swatch" type="button" data-image="assets/catalogo/posavasos-verde.webp" data-alt="Posavasos de crochet en forma de corazón verdes con borde melocotón" data-product="Posavasos · Verde" aria-pressed="false" aria-controls="posavasos-panel-verde">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/posavasos-verde.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Verde</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="variant-panels" aria-live="polite">
+            <div class="variant-panel" id="posavasos-panel-surtido">
+              <p class="cat-item__desc">Posavasos con forma de corazón en varios colores.</p>
+            </div>
+            <div class="variant-panel" id="posavasos-panel-marron" hidden>
+              <p class="cat-item__desc">Corazones marrones con borde celeste.</p>
+            </div>
+            <div class="variant-panel" id="posavasos-panel-rojo" hidden>
+              <p class="cat-item__desc">Corazones rojos con borde blanco.</p>
+            </div>
+            <div class="variant-panel" id="posavasos-panel-verde" hidden>
+              <p class="cat-item__desc">Corazones verdes con borde melocotón.</p>
+            </div>
+          </div>
+
+          <p class="cat-item__price"><span class="price">12&nbsp;€</span></p>
+          <a class="btn btn--primary cat-item__como" href="proceso.html" aria-label="Cómo pedirlo: Posavasos">Cómo pedirlo</a>
+        </div>
+      </article>
+      <article class="cat-item" id="monederos" data-category="monederos">
+        <div class="cat-item__media">
+          <img src="assets/catalogo/monederos.webp" alt="Dos monederos de crochet, verde y marrón, con solapa ondulada y botón de madera" width="736" height="920" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-item__content">
+          <p class="eyebrow">Monederos</p>
+          <h2 class="cat-item__name">Monederos</h2>
+          <p class="cat-item__desc">Solapa ondulada y botón de madera.</p>
+          <p class="cat-item__price"><span class="price">10&nbsp;€</span></p>
+          <a class="btn btn--primary cat-item__como" href="proceso.html" aria-label="Cómo pedirlo: Monederos">Cómo pedirlo</a>
+        </div>
+      </article>
+      <article class="cat-item cat-item--variantes" id="set-monedero-estuche" data-category="monederos">
+        <div class="cat-item__media">
+          <img src="assets/catalogo/set-monedero-estuche.webp" alt="Monedero y estuche de crochet en beige con borde café" width="736" height="920" loading="lazy" decoding="async" data-variant-media>
+        </div>
+        <div class="cat-item__content">
+          <p class="eyebrow">Monederos</p>
+          <h2 class="cat-item__name">Set monedero + estuche</h2>
+
+          <div class="variant-picker">
+            <p class="variant-picker__label" id="set-monedero-estuche-label">Color</p>
+            <div class="variant-swatches" role="group" aria-labelledby="set-monedero-estuche-label">
+              <button class="variant-swatch is-active" type="button" data-image="assets/catalogo/set-monedero-estuche.webp" data-alt="Monedero y estuche de crochet en beige con borde café" data-product="Set monedero + estuche · Café" aria-pressed="true" aria-controls="set-monedero-estuche-panel-cafe">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/set-monedero-estuche.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Café</span>
+              </button>
+              <button class="variant-swatch" type="button" data-image="assets/catalogo/set-monedero-estuche-rosa.webp" data-alt="Monedero y estuche de crochet en rosa con borde blanco" data-product="Set monedero + estuche · Rosa" aria-pressed="false" aria-controls="set-monedero-estuche-panel-rosa">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/set-monedero-estuche-rosa.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Rosa</span>
+              </button>
+              <button class="variant-swatch" type="button" data-image="assets/catalogo/set-monedero-estuche-azul.webp" data-alt="Monedero y estuche de crochet en azul petróleo con borde turquesa" data-product="Set monedero + estuche · Azul" aria-pressed="false" aria-controls="set-monedero-estuche-panel-azul">
+                <span class="variant-swatch__thumb" aria-hidden="true"><img src="assets/catalogo/set-monedero-estuche-azul.webp" alt="" width="64" height="80" loading="lazy" decoding="async"></span>
+                <span class="variant-swatch__name">Azul</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="variant-panels" aria-live="polite">
+            <div class="variant-panel" id="set-monedero-estuche-panel-cafe">
+              <p class="cat-item__desc">Monedero y estuche a juego con botón de madera.</p>
+            </div>
+            <div class="variant-panel" id="set-monedero-estuche-panel-rosa" hidden>
+              <p class="cat-item__desc">Monedero y estuche a juego, en rosa con borde blanco.</p>
+            </div>
+            <div class="variant-panel" id="set-monedero-estuche-panel-azul" hidden>
+              <p class="cat-item__desc">Monedero y estuche a juego, en azul con borde turquesa.</p>
+            </div>
+          </div>
+
+          <p class="cat-item__price"><span class="price">25&nbsp;€</span></p>
+          <a class="btn btn--primary cat-item__como" href="proceso.html" aria-label="Cómo pedirlo: Set monedero + estuche">Cómo pedirlo</a>
+        </div>
+      </article>
+      <article class="cat-item" id="patron-perritos" data-category="patrones">
+        <div class="cat-item__media">
+          <img src="assets/subpagina-patrones/patron-de-perrito.webp" alt="Marcapáginas de crochet con forma de perro salchicha sobre una tela blanca y un libro" width="736" height="981" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-item__content">
+          <p class="eyebrow">Patrones</p>
+          <h2 class="cat-item__name">Patrón perritos</h2>
+          <p class="cat-item__desc">Para tejer tu propio perro salchicha.</p>
+          <p class="cat-item__price"><span class="price">Gratis</span></p>
+          <a class="btn btn--primary cat-item__como" href="patrones.html#perritos" aria-label="Ver patrón: Marcapáginas perrito">Ver patrón</a>
+        </div>
+      </article>
+      <article class="cat-item" id="patron-monedero" data-category="patrones">
+        <div class="cat-item__media">
+          <img src="assets/subpagina-patrones/patron-monedero.webp" alt="Dos mini monederos de crochet con solapa de conchas y botón de madera" width="736" height="981" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-item__content">
+          <p class="eyebrow">Patrones</p>
+          <h2 class="cat-item__name">Patrón monedero</h2>
+          <p class="cat-item__desc">Para tejer tu monedero con solapa y botón.</p>
+          <p class="cat-item__price"><span class="price">Gratis</span></p>
+          <a class="btn btn--primary cat-item__como" href="patrones.html#monedero" aria-label="Ver patrón: Monedero">Ver patrón</a>
+        </div>
+      </article>
+      <article class="cat-item" id="patron-estuche" data-category="patrones">
+        <div class="cat-item__media">
+          <img src="assets/subpagina-patrones/patron-estuche.webp" alt="Dos estuches de crochet, marrón y rosa, con borde de conchas y botón" width="736" height="981" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-item__content">
+          <p class="eyebrow">Patrones</p>
+          <h2 class="cat-item__name">Patrón estuche</h2>
+          <p class="cat-item__desc">Para tejer tu propio estuche.</p>
+          <p class="cat-item__price"><span class="price">Gratis</span></p>
+          <a class="btn btn--primary cat-item__como" href="patrones.html#estuche" aria-label="Ver patrón: Estuche">Ver patrón</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="catalog-footer">
+      <a class="catalog-vertodo" id="ver-todo-catalogo" href="catalogo.html" hidden><span aria-hidden="true">&larr;</span> Ver todo el catálogo</a>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a class="logo logo--footer" href="index.html" aria-label="Crochetbysofi — volver al inicio">
+        <span class="logo__crochet">Crochet</span><span class="logo__by">by</span><span class="logo__sofi">sofi</span>
+      </a>
+      <p class="site-footer__tagline">Tejidos Artesanales Con Amor</p>
+      <nav aria-label="Pie de página">
+        <ul class="site-footer__links">
+          <li><a href="index.html#colecciones">Colecciones</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="index.html#sobre-sofi">Sobre mí</a></li>
+          <li><a href="proceso.html">¿Cómo hacer un pedido?</a></li>
+        </ul>
+      </nav>
+      <p class="site-footer__legal">&copy; <span id="year">2026</span> Crochetbysofi. Hecho a mano con amor.</p>
+    </div>
+  </footer>
+
+  <!-- ===== DOMINIO JS ===== -->
+  <script type="module" src="main.js?v=20261216"></script>
+  <!-- ===== FIN bloque JS ===== -->
+</body>
+</html>
